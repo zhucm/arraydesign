@@ -1,0 +1,20 @@
+diff --git a/node_modules/@paddleocr/paddleocr-js/dist/index.mjs b/node_modules/@paddleocr/paddleocr-js/dist/index.mjs
+--- a/node_modules/@paddleocr/paddleocr-js/dist/index.mjs
++++ b/node_modules/@paddleocr/paddleocr-js/dist/index.mjs
+@@ -866,6 +866,6 @@
+ async function createDetModelSession(ort, modelBytes, backend, webgpuState) {
+   const providerCandidates = getProviderCandidates(backend, webgpuState);
+-  return withTimeout(createSession(ort, modelBytes, providerCandidates), 6e4, "Detection model");
++  return withTimeout(createSession(ort, modelBytes, providerCandidates), 3e5, "Detection model");
+ }
+ function preprocess$1(context, mats, params) {
+   return mats.map((mat) => preprocessSample$1(context, mat, params));
+@@ -1177,7 +1177,7 @@
+   const providerCandidates = getProviderCandidates(backend, webgpuState);
+   return withTimeout(
+     createSession(ort, modelBytes, providerCandidates),
+-    6e4,
++    3e5,
+     "Recognition model"
+   );
+ }
