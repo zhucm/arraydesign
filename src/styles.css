@@ -113,9 +113,11 @@ html,body,#root{height:100%;overflow:hidden}
 .project-title button svg{width:17px;height:17px}
 .project-title input{width:190px;padding:5px 7px;border:1px solid #cbdad0;border-radius:5px;font-size:22px;color:#25352f}
 .header-actions{display:flex;align-items:center;gap:9px}
-.header-actions button,.primary-button,.share-link-row button{border:1px solid #dbe4df;border-radius:6px;background:#fff;color:#4b695c;padding:9px 13px;font-size:11px;white-space:nowrap}
-.header-actions button.icon-action{display:grid;place-items:center;width:38px;height:36px;padding:8px}
-.header-actions button.icon-action svg{width:19px;height:19px}
+.header-actions button,.header-actions .home-action,.primary-button,.share-link-row button{border:1px solid #dbe4df;border-radius:6px;background:#fff;color:#4b695c;padding:9px 13px;font-size:11px;white-space:nowrap}
+.header-actions .icon-action{display:grid;place-items:center;width:38px;height:36px;padding:8px}
+.header-actions .icon-action svg{width:19px;height:19px}
+.home-action:hover{background:#eaf1ed}
+.home-action:focus-visible{outline:2px solid #4d8e77;outline-offset:3px}
 .canvas-toolbar .hand-drawing-trigger{display:flex;align-items:center;gap:5px;height:32px;padding:0 5px;flex-shrink:0;border:0;border-radius:6px;background:transparent;color:#4b695c;font-size:12px;white-space:nowrap}
 .canvas-toolbar .hand-drawing-trigger svg{width:24px;height:24px}
 button.primary-button{background:#356b59;border-color:#356b59;color:#fff}
@@ -307,7 +309,7 @@ button.primary-button:hover:not(:disabled){background:#285744}
 .help-guide-qr p,.help-guide-qr a{display:block;margin-top:6px;font-size:11px;line-height:1.7;color:#80968a;overflow-wrap:anywhere}
 @media(max-width:800px){.help-guide-panel{top:66px;right:12px;max-width:calc(100vw - 24px);max-height:calc(100dvh - 90px - env(safe-area-inset-bottom,0px));padding:20px}.help-guide-qr{display:none}}
 @media(hover:none) and (pointer:coarse){.help-guide-qr{display:none}}
-@media(max-width:480px){.header-actions{gap:6px}.header-actions button.icon-action{width:32px;padding:6px}.header-actions button.icon-action svg{width:18px;height:18px}}
+@media(max-width:480px){.header-actions{gap:6px}.header-actions .icon-action{width:32px;padding:6px}.header-actions .icon-action svg{width:18px;height:18px}}
 @media(max-width:380px){.brand h1 span{margin-left:8px;padding-left:8px}.brand{gap:8px}}
 .saved-designs{display:flex;align-items:center}
 .saved-designs-menu{position:fixed;z-index:110;width:360px;max-width:calc(100vw - 24px);max-height:min(480px,calc(100dvh - 90px));display:flex;flex-direction:column;border:1px solid #dce6df;border-radius:10px;background:#fff;color:#425261;box-shadow:0 12px 36px #203a3029;overflow:hidden}
@@ -320,8 +322,8 @@ button.primary-button:hover:not(:disabled){background:#285744}
 .saved-designs-list button span{font-size:11px;color:#91a096}
 .saved-designs-list p{padding:22px 12px;font-size:13px;line-height:1.8;color:#91a096}
 .saved-designs-note{padding:10px 16px;border-top:1px solid #edf1ee}
-@media(max-width:480px){.header-actions{gap:4px}.header-actions button.icon-action{width:28px;padding:5px}}
-@media(max-width:380px){.header-actions button.icon-action{width:26px}}
+@media(max-width:480px){.header-actions{gap:4px}.header-actions .icon-action{width:28px;padding:5px}}
+@media(max-width:380px){.header-actions .icon-action{width:26px}}
 .saved-design-row{display:flex;align-items:center;gap:4px}
 .saved-design-row:hover,.saved-design-row:focus-within,.saved-design-row.is-current{background:#edf5f0;border-radius:6px}
 .dimension-overlay{position:fixed;z-index:180;inset:0;display:flex;align-items:center;justify-content:center;padding:16px;background:#192d254d;backdrop-filter:blur(3px)}

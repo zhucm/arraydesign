@@ -447,6 +447,9 @@ export function App() {
         <button className="icon-action" aria-label="导入 JSON" title="导入 JSON" onClick={() => fileInput.current?.click()} disabled={loading}><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 15V3m0 0 4 4m-4-4L8 7M5 14v6h14v-6" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"/></svg></button>
         <button className="primary-button icon-action" aria-label={sharing ? '正在生成分享链接' : '分享方案'} title={sharing ? '正在生成分享链接' : '分享方案'} onClick={createShare} disabled={loading || sharing}><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m8 10 8-5M8 14l8 5" stroke="currentColor" strokeWidth="1.7"/><circle cx="5" cy="12" r="3" stroke="currentColor" strokeWidth="1.7"/><circle cx="19" cy="4" r="3" stroke="currentColor" strokeWidth="1.7"/><circle cx="19" cy="20" r="3" stroke="currentColor" strokeWidth="1.7"/></svg></button>
         <HelpGuide />
+        <a className="icon-action home-action" href="https://yotooapp.com/" target="_blank" rel="noopener noreferrer" aria-label="在新标签页打开首页" title="首页">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m3 10 9-7 9 7M5 9v11h5v-6h4v6h5V9" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round"/></svg>
+        </a>
       </div>
       <input ref={fileInput} type="file" accept=".json,application/json" aria-label="导入 JSON 方案文件" hidden onChange={event => { const file = event.target.files?.[0]; event.target.value = ''; if (file) void importDesign(file); }} />
       {shareUrl && <div className="share-panel" role="dialog" aria-label="分享方案" onKeyDown={event => { if (event.key === 'Escape') setShareUrl(null); }}>
